@@ -1,6 +1,6 @@
-# Crypto Wallet Manager
+# Crypto Wallet Fun Project
 
-Muj fun project. Pro jistotu pisu, ze je pouze k edukativnim ucelylum. Pripadne rad dovysvetlim jak funguje. 
+Muj fun project. Pro jistotu pisu, ze je pouze k edukativnim ucelum. Pripadne rad dovysvetlim jak funguje. 
 
 ## Požadavky
 
