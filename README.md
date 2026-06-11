@@ -1,32 +1,37 @@
 # Crypto Wallet Fun Project
 
-Muj fun project. Pro jistotu pisu, ze je pouze k edukativnim ucelum. Pripadne rad dovysvetlim jak funguje. 
+My fun project. Just to be safe, I want to mention that it is intended for educational purposes only. I would also be happy to explain in more detail how it works if needed.
 
-## Požadavky
+## Requirements
 
-- Python 3.8 a novější.
-- Závislosti: `web3` a `eth_account`.
+* Python 3.8 or newer.
+* Dependencies: `web3` and `eth_account`.
 
-Můžete je nainstalovat pomocí pip:
+You can install them using pip:
+
 ```bash
 pip install web3 eth-account
 ```
 
-## Jak spustit projekt
+## How to Run the Project
 
-1. Otevřete terminál (příkazový řádek) a přejděte do složky s tímto projektem.
-2. Spusťte hlavní backendový server pomocí Pythonu:
+1. Open your terminal (command prompt) and navigate to the folder containing this project.
+2. Start the main backend server using Python:
+
 ```bash
 python web3_server.py
 ```
-3. Server by se měl spustit a v konzoli uvidíte zprávu: `Serving Secure Tracker with Web3 on http://127.0.0.1:8001`
-4. Nyní otevřete svůj webový prohlížeč (např. Chrome, Firefox, Edge) a do adresního řádku zadejte:
+
+3. The server should start, and you should see the following message in the console: `Serving Secure Tracker with Web3 on http://127.0.0.1:8001`
+4. Now open your web browser (e.g., Chrome, Firefox, Edge) and enter the following address into the address bar:
+
 ```
 http://127.0.0.1:8001
 ```
-5. Zobrazí se Vám uživatelské rozhraní aplikace, které pro svůj chod využívá PyScript a komunikuje s Vaším lokálním serverem.
 
-## Jak to funguje
+5. The application's user interface will appear. It uses PyScript to operate and communicates with your local server.
 
-- Po spuštění serveru a otevření webového rozhraní můžete využívat skener a ověřování seed frází.
-- Nalezené aktivní peněženky s historií transakcí nebo zůstatkem (tzv. "hits") se automaticky ukládají do lokálního souboru `hits.json` ve stejné složce jako projekt.
+## How It Works
+
+* After starting the server and opening the web interface, you can use the scanner and seed phrase verification features.
+* Any active wallets found with transaction history or a balance (so-called "hits") are automatically saved to a local file named `hits.json` in the same folder as the project.
