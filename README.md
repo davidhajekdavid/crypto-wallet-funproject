@@ -1,6 +1,6 @@
-# Secure Tracker
+# Crypto Wallet Manager
 
-Tento projekt je nástroj pro sledování a kontrolu seed frází a zůstatků na různých EVM blockchainech (Ethereum, BSC, Polygon, Arbitrum, Optimism, Avalanche, Base).
+Muj fun project. Pro jistotu pisu, ze je pouze k edukativnim ucelylum. Pripadne rad dovysvetlim jak funguje. 
 
 ## Požadavky
 
